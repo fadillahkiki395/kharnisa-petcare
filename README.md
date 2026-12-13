@@ -2,21 +2,18 @@
 
 Prototype web responsif untuk tugas UAS Strategi Pengembangan Produk.
 
-## Cara menjalankan
-1. Ekstrak folder proyek.
-2. Buka `index.html` menggunakan browser (Chrome/Edge/Firefox).
-3. Masuk dengan nama apa pun pada halaman Login.
-4. Coba navigasi Beranda, Katalog Produk, Booking Layanan, serta Keranjang & Pesanan.
-
-## Halaman yang tersedia
-- Login / Register (simulasi)
+## Halaman
+- Login / Registrasi (simulasi)
 - Beranda
-- Katalog produk dengan filter kategori dan tombol tambah ke keranjang
+- Katalog Produk
 - Booking Grooming dan Pet Hotel
-- Checkout, delivery, dan status pesanan (simulasi)
+- Checkout dan Status Pesanan
 
-## Catatan akademik
-Prototype ini merupakan demonstrasi antarmuka dan alur pengguna. Data produk, harga, akun, serta transaksi adalah data simulasi, bukan data operasional Kharnisa Petshop. Belum terhubung ke database, payment gateway, atau sistem admin produksi.
+## Cara mencoba
+1. Buka `index.html` melalui browser, atau kunjungi GitHub Pages setelah file diperbarui.
+2. Pada halaman awal, pilih **Daftar akun baru** untuk membuat profil demo.
+3. Isi nama, email, dan kata sandi (minimal 4 karakter), lalu klik **Daftar dan lanjutkan**.
+4. Coba katalog, tambahkan produk ke keranjang, lakukan booking, lalu klik **Keluar** untuk kembali ke halaman login.
 
-## Upload ke GitHub
-Buat repository baru bernama `kharnisa-petcare`, lalu unggah `index.html` dan `README.md`. Untuk mempublikasikan demo menggunakan GitHub Pages, buka Settings → Pages → Deploy from a branch → pilih `main` dan folder `/root` (atau `/` sesuai opsi yang tampil), lalu Save.
+## Catatan
+Login/registrasi, keranjang, pemesanan, dan reservasi merupakan simulasi sisi browser untuk demonstrasi prototype. Data akun tidak divalidasi melalui server dan aplikasi belum menggunakan database, sistem pembayaran, atau autentikasi produksi.
